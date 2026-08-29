@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumière Paris — Luxury Travel Experiences</title>
+  <meta name="description" content="Discover the magic of Paris with Lumière Paris. Expertly planned journeys, iconic landmarks, and unforgettable Parisian experiences tailored for every traveller." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========================= NAV ========================= -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-accent">✦</span> LUMIÈRE PARIS
+      </a>
+      <ul class="nav-links">
+        <li><a href="#why-paris">The City</a></li>
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Book a Journey</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========================= HERO ========================= -->
+  <section id="hero">
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1800&q=80&auto=format&fit=crop&fm=webp" 
+           alt="Paris Eiffel Tower at golden hour" class="hero-img"
+           onerror="this.src='https://picsum.photos/id/674/1800/1000'" />
+      <div class="hero-gradient"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal">
+        <span class="dot"></span> Paris, France
+      </div>
+      <h1 class="hero-title reveal" style="--delay:.15s">
+        Discover the<br/><em>Magic of Paris</em>
+      </h1>
+      <p class="hero-sub reveal" style="--delay:.3s">
+        Experience the romance, culture, history, and unforgettable beauty of Paris with expertly planned journeys designed for every kind of traveller.
+      </p>
+      <div class="hero-actions reveal" style="--delay:.45s">
+        <a href="#experiences" class="btn-primary">Explore Paris</a>
+        <a href="#packages" class="btn-secondary">Plan Your Trip</a>
+      </div>
+    </div>
+
+    <!-- Hero info cards & scroll indicator -->
+    <div class="hero-cards-wrapper reveal" style="--delay:.6s">
+      <div class="hero-cards">
+        <div class="hero-card">
+          <div class="hero-card-icon">✦</div>
+          <div>
+            <h3>Unforgettable Experiences</h3>
+            <p>Discover iconic landmarks, hidden gems, authentic cuisine, and unforgettable Parisian moments.</p>
+          </div>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-card">
+          <div class="hero-card-icon">◈</div>
+          <div>
+            <h3>Tailored Journeys</h3>
+            <p>Beautifully planned Paris experiences designed around your interests, schedule, and travel style.</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="#why-paris" class="hero-scroll" aria-label="Scroll down">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========================= WHY PARIS ========================= -->
+  <section id="why-paris">
+    <div class="container">
+      <div class="why-layout">
+        <div class="why-text">
+          <span class="eyebrow reveal">The City of Light</span>
+          <h2 class="section-title reveal" style="--delay:.1s">Paris — A City<br/>That <em>Inspires</em></h2>
+          <p class="section-lead reveal" style="--delay:.2s">More than a destination, Paris is an experience waiting to be discovered.</p>
+          <p class="section-body reveal" style="--delay:.3s">
+            Paris is more than a destination—it is an experience. Wander through charming streets, admire world-famous architecture, enjoy authentic French cuisine, and discover centuries of art and culture around every corner.
+          </p>
+          <a href="#experiences" class="btn-outline reveal" style="--delay:.4s">Discover More</a>
+        </div>
+        <div class="why-image reveal" style="--delay:.2s">
+          <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=900&q=80&auto=format&fit=crop&fm=webp" alt="Paris cityscape"
+               onerror="this.src='https://picsum.photos/id/318/900/560'" />
+          <div class="why-image-badge">
+            <span class="badge-num">30M+</span>
+            <span class="badge-text">Visitors per year</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Highlights grid -->
+      <div class="highlights-grid">
+        <div class="highlight-card reveal">
+          <div class="highlight-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="36" height="36">
+              <line x1="12" y1="2" x2="12" y2="4"/>
+              <path d="M9.5 4h5l1 4H8.5l1-4z"/>
+              <path d="M7.5 8l-2 7h13l-2-7"/>
+              <path d="M5.5 15l-1.5 5h16l-1.5-5"/>
+              <line x1="5" y1="20" x2="19" y2="20"/>
+              <line x1="8" y1="11" x2="16" y2="11"/>
+            </svg>
+          </div>
+          <h3>Eiffel Tower</h3>
+          <p>Experience one of the world's most recognizable landmarks and enjoy breathtaking views across the Paris skyline.</p>
+        </div>
+        <div class="highlight-card reveal" style="--delay:.1s">
+          <div class="highlight-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="36" height="36">
+              <rect x="3" y="3" width="18" height="14" rx="2"/>
+              <path d="M7 21h10M12 17v4"/>
+              <circle cx="8" cy="9" r="1.5" fill="currentColor" stroke="none"/>
+              <path d="M11 9.5c1-1.5 4-2 5 0s-1 3-5 4.5"/>
+            </svg>
+          </div>
+          <h3>Art &amp; Culture</h3>
+          <p>Explore legendary museums, galleries, historic streets, and centuries of artistic heritage waiting to be discovered.</p>
+        </div>
+        <div class="highlight-card reveal" style="--delay:.2s">
+          <div class="highlight-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="36" height="36">
+              <path d="M4 6c0-1 .5-2 2-2s2.5 1.5 4 1.5S12.5 4 14 4s2 1 2 2c0 3-2.5 5-6 5S4 9 4 6z"/>
+              <path d="M8 11v2M16 11v2"/>
+              <path d="M6 13c0 3 2 5 6 5s6-2 6-5"/>
+              <line x1="9" y1="18" x2="9" y2="20"/>
+              <line x1="15" y1="18" x2="15" y2="20"/>
+              <line x1="7" y1="20" x2="17" y2="20"/>
+            </svg>
+          </div>
+          <h3>French Cuisine</h3>
+          <p>Discover authentic French flavours, charming cafés, traditional bakeries, and unforgettable dining experiences.</p>
+        </div>
+        <div class="highlight-card reveal" style="--delay:.3s">
+          <div class="highlight-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="36" height="36">
+              <path d="M3 21h18"/>
+              <path d="M5 21V9l7-6 7 6v12"/>
+              <rect x="9" y="14" width="6" height="7"/>
+              <path d="M9 10h6M7 10V6M17 10V6"/>
+              <line x1="7" y1="6" x2="17" y2="6"/>
+            </svg>
+          </div>
+          <h3>Architecture</h3>
+          <p>Admire elegant boulevards, historic buildings, hidden courtyards, and iconic Parisian neighbourhoods.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= EXPERIENCES ========================= -->
+  <section id="experiences">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow reveal">What Awaits You</span>
+        <h2 class="section-title reveal" style="--delay:.1s">Unforgettable <em>Experiences</em><br/>in Paris</h2>
+        <p class="section-lead reveal" style="--delay:.2s">Discover handcrafted moments that turn a Paris trip into a lifelong memory.</p>
+      </div>
+
+      <div class="exp-grid">
+        <div class="exp-card exp-large reveal">
+          <!-- Eiffel Tower at dusk -->
+          <img src="https://images.unsplash.com/photo-1543349689-9a4d426bee8e?w=900&q=80&auto=format&fit=crop&fm=webp" alt="Eiffel Tower at dusk"
+               onerror="this.src='https://picsum.photos/id/325/900/600'" />
+          <div class="exp-overlay"></div>
+          <div class="exp-content">
+            <span class="exp-tag">Landmark</span>
+            <h3>Eiffel Tower at Dusk</h3>
+            <p>Watch the iron lady light up against a violet Paris sky in an experience you will carry for a lifetime.</p>
+            <a href="#packages" class="exp-link">Book Experience →</a>
+          </div>
+        </div>
+
+        <div class="exp-card reveal" style="--delay:.1s">
+          <!-- Louvre Museum Paris -->
+          <img src="https://images.unsplash.com/photo-1566127992631-137a642a90f4?w=700&q=80&auto=format&fit=crop&fm=webp" alt="Louvre Museum Paris"
+               onerror="this.src='https://picsum.photos/id/1019/700/500'" />
+          <div class="exp-overlay"></div>
+          <div class="exp-content">
+            <span class="exp-tag">Culture</span>
+            <h3>Louvre &amp; Beyond</h3>
+            <p>Private guided tours through the world's greatest art collection and Paris's historic museums.</p>
+            <a href="#packages" class="exp-link">Book Experience →</a>
+          </div>
+        </div>
+
+        <div class="exp-card reveal" style="--delay:.2s">
+          <!-- Seine River Paris -->
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=700&q=80&auto=format&fit=crop&fm=webp" alt="Seine River Cruise Paris"
+               onerror="this.src='https://picsum.photos/id/65/700/500'" />
+          <div class="exp-overlay"></div>
+          <div class="exp-content">
+            <span class="exp-tag">Scenic</span>
+            <h3>Seine River Cruise</h3>
+            <p>Drift past glittering Parisian bridges and illuminated monuments on a private evening river cruise.</p>
+            <a href="#packages" class="exp-link">Book Experience →</a>
+          </div>
+        </div>
+
+        <div class="exp-card reveal" style="--delay:.1s">
+          <!-- French Cuisine Fine Dining -->
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80&auto=format&fit=crop&fm=webp" alt="French Cuisine Dining"
+               onerror="this.src='https://picsum.photos/id/292/700/500'" />
+          <div class="exp-overlay"></div>
+          <div class="exp-content">
+            <span class="exp-tag">Dining</span>
+            <h3>Gastronomic Paris</h3>
+            <p>Savour Michelin-starred French cuisine, wine tastings, and authentic bakery tours through Montmartre.</p>
+            <a href="#packages" class="exp-link">Book Experience →</a>
+          </div>
+        </div>
+
+        <div class="exp-card reveal" style="--delay:.2s">
+          <!-- Montmartre Village Paris -->
+          <img src="https://images.unsplash.com/photo-1431274172761-fcdab704a114?w=700&q=80&auto=format&fit=crop&fm=webp" alt="Montmartre Paris"
+               onerror="this.src='https://picsum.photos/id/162/700/500'" />
+          <div class="exp-overlay"></div>
+          <div class="exp-content">
+            <span class="exp-tag">Neighbourhood</span>
+            <h3>Montmartre Village</h3>
+            <p>Wander cobblestone lanes, artist studios, and rooftop vistas of the city from the bohemian hilltop village.</p>
+            <a href="#packages" class="exp-link">Book Experience →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= PACKAGES ========================= -->
+  <section id="packages">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow reveal">Curated For You</span>
+        <h2 class="section-title reveal" style="--delay:.1s">Tailored Paris <em>Packages</em></h2>
+        <p class="section-lead reveal" style="--delay:.2s">Choose the journey that speaks to your soul — from romantic escapes to cultural deep-dives.</p>
+      </div>
+
+      <div class="packages-grid">
+        <div class="pkg-card reveal">
+          <div class="pkg-badge">Most Popular</div>
+          <div class="pkg-media">
+            <!-- Romantic Paris -->
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=700&q=80&auto=format&fit=crop&fm=webp" alt="Romantic Paris"
+                 onerror="this.src='https://picsum.photos/id/674/700/420'" />
+          </div>
+          <div class="pkg-body">
+            <span class="pkg-duration">5 Days / 4 Nights</span>
+            <h3>Romantic Escape</h3>
+            <p>Perfect for couples. Stay in a boutique hotel, enjoy candlelit dinners, a Seine cruise, and a private Eiffel Tower visit.</p>
+            <ul class="pkg-features">
+              <li>✦ Boutique hotel accommodation</li>
+              <li>✦ Private Seine river dinner cruise</li>
+              <li>✦ Eiffel Tower priority access</li>
+              <li>✦ Champagne welcome gift</li>
+            </ul>
+            <div class="pkg-footer">
+              <div class="pkg-price"><span>From</span> €1,850 <span>/ person</span></div>
+              <a href="#contact" class="btn-primary small">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pkg-card reveal" style="--delay:.15s">
+          <div class="pkg-media">
+            <!-- Cultural Immersion Paris -->
+            <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=700&q=80&auto=format&fit=crop&fm=webp" alt="Louvre Museum Cultural Paris"
+                 onerror="this.src='https://picsum.photos/id/1019/700/420'" />
+          </div>
+          <div class="pkg-body">
+            <span class="pkg-duration">7 Days / 6 Nights</span>
+            <h3>Cultural Immersion</h3>
+            <p>Dive deep into Paris's art, history, and culture. Visit the Louvre, Musée d'Orsay, Versailles, and Sainte-Chapelle.</p>
+            <ul class="pkg-features">
+              <li>✦ Private museum guided tours</li>
+              <li>✦ Day trip to Versailles Palace</li>
+              <li>✦ Opera or cabaret evening</li>
+              <li>✦ Art workshop in Montmartre</li>
+            </ul>
+            <div class="pkg-footer">
+              <div class="pkg-price"><span>From</span> €2,450 <span>/ person</span></div>
+              <a href="#contact" class="btn-primary small">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pkg-card reveal" style="--delay:.3s">
+          <div class="pkg-media">
+            <!-- Luxury Grand Tour Paris -->
+            <img src="https://images.unsplash.com/photo-1543349689-9a4d426bee8e?w=700&q=80&auto=format&fit=crop&fm=webp" alt="Luxury Paris Grand Tour"
+                 onerror="this.src='https://picsum.photos/id/325/700/420'" />
+          </div>
+          <div class="pkg-body">
+            <span class="pkg-duration">10 Days / 9 Nights</span>
+            <h3>Luxury Grand Tour</h3>
+            <p>The ultimate Paris experience. Five-star hotels, Michelin-starred dinners, private tours, and exclusive access.</p>
+            <ul class="pkg-features">
+              <li>✦ 5-star hotel on the Champs-Élysées</li>
+              <li>✦ Michelin-starred dining every evening</li>
+              <li>✦ Private chauffeur & concierge</li>
+              <li>✦ Exclusive after-hours Louvre visit</li>
+            </ul>
+            <div class="pkg-footer">
+              <div class="pkg-price"><span>From</span> €6,200 <span>/ person</span></div>
+              <a href="#contact" class="btn-primary small">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust stats bar -->
+      <div class="stats-bar">
+        <div class="stat reveal">
+          <span class="stat-num">12K+</span>
+          <span class="stat-label">Happy Travellers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat reveal" style="--delay:.1s">
+          <span class="stat-num">15+</span>
+          <span class="stat-label">Years of Excellence</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat reveal" style="--delay:.2s">
+          <span class="stat-num">98%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat reveal" style="--delay:.3s">
+          <span class="stat-num">200+</span>
+          <span class="stat-label">Curated Experiences</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= EIFFEL CONTACT ========================= -->
+  <section id="contact">
+    <div class="contact-bg">
+      <img src="https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=1800&q=80&auto=format&fit=crop&fm=webp" alt="Eiffel Tower at night" class="contact-bg-img"
+           onerror="this.src='https://picsum.photos/id/325/1800/1000'" />
+      <div class="contact-bg-gradient"></div>
+    </div>
+
+    <div class="container contact-container">
+      <div class="contact-inner reveal">
+        <span class="eyebrow light">Begin Your Journey</span>
+        <h2 class="section-title light">
+          Your Paris<br/><em>Adventure Awaits</em>
+        </h2>
+        <p class="section-lead light">
+          Let us craft your perfect Paris itinerary. Tell us your dream — we will make it real.
+        </p>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" name="firstName" placeholder="Jean-Pierre" required />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Dupont" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="travellers">Number of Travellers</label>
+              <select id="travellers" name="travellers">
+                <option>Solo</option>
+                <option>2 — Couple</option>
+                <option>3–4 — Small Group</option>
+                <option>5+ — Group</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="package">Preferred Package</label>
+              <select id="package" name="package">
+                <option>Romantic Escape</option>
+                <option>Cultural Immersion</option>
+                <option>Luxury Grand Tour</option>
+                <option>Custom Itinerary</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Dream Paris Experience</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us what you'd love to experience in Paris…"></textarea>
+          </div>
+          <button type="submit" class="btn-primary full">Send My Enquiry →</button>
+        </form>
+      </div>
+
+      <!-- Eiffel Tower decorative illustration -->
+      <div class="eiffel-deco reveal" style="--delay:.3s" aria-hidden="true">
+        <svg viewBox="0 0 200 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="eiffel-svg">
+          <!-- Eiffel Tower stylised outline -->
+          <g opacity="0.18" stroke="#D4AF6A" stroke-width="1.5" fill="none">
+            <line x1="100" y1="10" x2="40" y2="200"/>
+            <line x1="100" y1="10" x2="160" y2="200"/>
+            <line x1="40" y1="200" x2="20" y2="300"/>
+            <line x1="160" y1="200" x2="180" y2="300"/>
+            <line x1="20" y1="300" x2="10" y2="380"/>
+            <line x1="180" y1="300" x2="190" y2="380"/>
+            <!-- cross beams -->
+            <line x1="55" y1="140" x2="145" y2="140"/>
+            <line x1="30" y1="240" x2="170" y2="240"/>
+            <line x1="15" y1="330" x2="185" y2="330"/>
+            <line x1="52" y1="120" x2="148" y2="120"/>
+            <line x1="35" y1="175" x2="165" y2="175"/>
+            <line x1="25" y1="215" x2="175" y2="215"/>
+            <line x1="12" y1="360" x2="188" y2="360"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo"><span class="logo-accent">✦</span> LUMIÈRE PARIS</a>
+          <p>Crafting extraordinary Paris journeys since 2010. Your dream, our expertise.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h4>Explore</h4>
+            <a href="#why-paris">The City</a>
+            <a href="#experiences">Experiences</a>
+            <a href="#packages">Packages</a>
+          </div>
+          <div>
+            <h4>Company</h4>
+            <a href="#">About Us</a>
+            <a href="#">Our Team</a>
+            <a href="#">Testimonials</a>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <a href="mailto:hello@lumiereparis.com">hello@lumiereparis.com</a>
+            <a href="tel:+33123456789">+33 1 23 45 67 89</a>
+            <a href="#">12 Rue de la Paix, Paris</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Lumière Paris. All rights reserved. Crafted with ♥ in Paris.</p>
+      </div>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

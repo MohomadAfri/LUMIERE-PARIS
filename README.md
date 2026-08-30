@@ -144,20 +144,6 @@ Possible future features include:
 
 ---
 
-## 📸 Screenshots
-
-Add screenshots of the website here:
-
-```markdown
-![Homepage](screenshots/home.png)
-
-![Destinations](screenshots/destinations.png)
-
-![Travel Section](screenshots/travel.png)
-```
-
----
-
 ## 🎯 Project Goals
 
 The main goals of this project are to:
